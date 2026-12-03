@@ -1,0 +1,4 @@
+- insert:
+    - id: ui-local-profile
+      name: dsh-ui-local-profile
+      config: {}

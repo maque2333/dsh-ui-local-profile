@@ -1,0 +1,54 @@
+{
+  "name": "dsh-ui-local-profile",
+  "version": "0.1.0",
+  "description": "DSH sidebar account footer local display profile: edit a display avatar and name in Settings; the override is stored on this machine and never changes the DeepSeek account.",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "ui",
+    "profile",
+    "sidebar"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": {
+      "default": "./package.json"
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1 <0.3.0"
+  },
+  "author": "maque2333",
+  "homepage": "https://github.com/maque2333/dsh-ui-local-profile#readme",
+  "bugs": {
+    "url": "https://github.com/maque2333/dsh-ui-local-profile/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maque2333/dsh-ui-local-profile.git"
+  }
+}
